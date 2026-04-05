@@ -1,1 +1,13 @@
+<script>
+function download(){
+  let url = document.getElementById("link").value;
 
+  if(url === ""){
+    alert("Link দাও আগে!");
+    return;
+  }
+
+  // redirect to downloader site
+  window.location.href = "https://www.savethevideo.com?url=" + encodeURIComponent(url);
+}
+</script>
